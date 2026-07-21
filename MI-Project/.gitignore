@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+backend/venv/
+
+# Build outputs
+frontend/.next/
+frontend/out/
+
+# Database & local secrets
+*.db
+backend/sql_app.db
+*.env
+*.env.local
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
